@@ -1,0 +1,40 @@
+export const CAR_STATS = {
+  BALANCED: {
+    accel: 0.00012,
+    brake: 0.00018,
+    turn: 0.0028,
+    maxSpeed: 4.2,
+    drag: 0.985,
+    grip: 0.88,
+    driftGrip: 0.94,
+    nitroBoost: 1.5,
+    nitroConsumption: 0.08,
+    nitroRegen: 0.02,
+  },
+
+  SPEEDSTER: {
+    accel: 0.00014,
+    brake: 0.00014,
+    turn: 0.0024,
+    maxSpeed: 5.0,
+    drag: 0.988,
+    grip: 0.82,
+    driftGrip: 0.93,
+    nitroBoost: 1.8,
+    nitroConsumption: 0.12,
+    nitroRegen: 0.015,
+  },
+
+  TANK: {
+    accel: 0.0001,
+    brake: 0.00022,
+    turn: 0.0034,
+    maxSpeed: 3.8,
+    drag: 0.982,
+    grip: 0.92,
+    driftGrip: 0.96,
+    nitroBoost: 1.3,
+    nitroConsumption: 0.06,
+    nitroRegen: 0.025,
+  },
+};
